@@ -68,9 +68,9 @@ Practical guides on iOS, SwiftUI and Laravel APIs for mobile apps, from [puneetp
 <!-- BLOG-POST-LIST:START -->
 - [Push Notifications from Laravel to iOS and Android &lpar;APNs + FCM&rpar;](https://puneetpal.dev/insights/laravel-push-notifications-ios-android-2026)
 - [Laravel API Versioning for Mobile Apps That Cannot Force-Update](https://puneetpal.dev/insights/laravel-api-versioning-mobile-apps-2026)
+- [App Maintenance Cost in 2026: What to Budget Yearly](https://puneetpal.dev/insights/app-maintenance-cost-2026)
 - [Hire a React Native Developer: 2026 Rates &amp; Vetting](https://puneetpal.dev/insights/hire-react-native-developer-2026)
 - [SwiftUI vs UIKit in 2026: Which Should Your App Use?](https://puneetpal.dev/insights/swiftui-vs-uikit-2026)
-- [App Maintenance Cost in 2026: What to Budget Yearly](https://puneetpal.dev/insights/app-maintenance-cost-2026)
 - [Secure Authentication Best Practices for Fintech Apps &lpar;2026&rpar;](https://puneetpal.dev/insights/secure-authentication-fintech-apps-2026)
 <!-- BLOG-POST-LIST:END -->
 
